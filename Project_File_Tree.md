@@ -1,3 +1,4 @@
+```
 .
 └── visual_art_project/
     ├── raw_materials/
@@ -28,3 +29,4 @@
         ├── index.html
         ├── README.md
         └── artworks.js
+```
